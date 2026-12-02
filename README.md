@@ -3,7 +3,7 @@
 A full-stack web application built with **PHP**, **MySQL**, **HTML5**, **CSS3**, and **JavaScript** that enables university students to create, discover, and manage course-based study groups, alongside a dedicated Admin Dashboard for system administration and analytics.
 
 - **Live Demo:** [studygroupportal.infy.click](https://studygroupportal.infy.click/)
-- **Video Walkthrough:** [Watch Demo](https://drive.google.com/file/d/1x5wtahuKcEb8Vlytru1qcqLcIywY--jk/view)
+- **Video Walkthrough:** [Watch Demo](https://drive.google.com/file/d/1M1NSwv4Hs17uEEy2X1ISAoP1hg4UxLqh/view?usp=sharing)
 
 ---
 
