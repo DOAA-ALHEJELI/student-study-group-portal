@@ -1,0 +1,65 @@
+@font-face {
+  font-family: 'Ubuntu';
+  src: url('../fonts/Ubuntu/Ubuntu-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+    background-color: #161b22;
+    color: #e6edf3;
+    font-family: 'Ubuntu', monocraft, Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+.topbar {
+    background-color: #0d1117;
+    border-bottom: 1px solid #30363d;
+}
+
+.card,
+.stat-card {
+    background-color: #21262d;
+    border-color: #30363d;
+    color: #e6edf3;
+}
+
+.card-edit {
+    background-color: #2b2416;
+    border-color: #9e6a03;
+}
+
+h1, .stat-card .stat-num {
+    color: #79c0ff;
+}
+
+th {
+    background-color: #161b22;
+    color: #c9d1d9;
+}
+
+th, td {
+    border-bottom-color: #30363d;
+}
+
+tr:hover {
+    background-color: #282e36;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+    background-color: #0d1117;
+    color: #e6edf3;
+    border-color: #30363d;
+}
+.add-circle {
+    color: #79c0ff;
+    border-color: #79c0ff;
+}
+.add-circle:hover {
+    background-color: #79c0ff;
+    color: #0d1117;
+}
